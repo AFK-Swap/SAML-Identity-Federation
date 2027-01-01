@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<md:EntityDescriptor xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata"
+ xmlns:ds="http://www.w3.org/2000/09/xmldsig#" entityID="https://idp.example.com">
+  <md:IDPSSODescriptor protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol" WantAuthnRequestsSigned="true">
+    <md:KeyDescriptor use="signing">
+      <ds:KeyInfo><ds:X509Data><ds:X509Certificate>MIIEPDCCAqSgAwIBAgIUZmWanfQAuYLKd1t2Xs79vE8RkY4wDQYJKoZIhvcNAQELBQAwJzElMCMGA1UEAwwcaWRwLmV4YW1wbGUuY29tIFNBTUwgc2lnbmluZzAeFw0yNzAxMDExMzUzMDZaFw0yODAxMDExNDAzMDZaMCcxJTAjBgNVBAMMHGlkcC5leGFtcGxlLmNvbSBTQU1MIHNpZ25pbmcwggGiMA0GCSqGSIb3DQEBAQUAA4IBjwAwggGKAoIBgQCp7l3sL1WieWsCOXTFgIEWBPvDEbhr9k7654VSRn2yx8YniyF/bDpl01BDiqz+6SZdXA0bkQEAN1b7STFEZOWKa0GbDjRoeTZ/dC20A7mhI2Tmix5/W3RKt85c7Zpo66KosgJnHb87Gsax/fC0DWo8j/Rf22m5shAMogiAGD/ia3qQPMUxBvCJbJmD+Lh7IvnZOLnlY+ppGuy3FCrnmH4hKlDXMQ/3VV/WnGx1LgiVara73kdM0sp2Xo36+in8mYgR9mT6FW0UAEy19b8/QGVXnzffiq7hmB6OscaiLfN0riHWFVPosgH1KRHeZ92vl/YL4oKMEbZlJSDyFPZpbIrX8hZnaEONyJDGYARDRIp53ehm+o5D6KAgITxoYFpdQm3VCYT5HoI/aWBeHJuZKx6sBo43IxmGjKb4Eclm1Rgi3h7agPdbmxxpjlcW9vgD1Sr/YVaOrh8M0kRrWGmzvIe+7Akdu0NBud9rGyG07sq4XeEKoKrMbWDULyGmteaZc1MCAwEAAaNgMF4wDAYDVR0TAQH/BAIwADAOBgNVHQ8BAf8EBAMCB4AwHQYDVR0OBBYEFA3xidj94U7NAHJDzUb+8hKRuTQrMB8GA1UdIwQYMBaAFA3xidj94U7NAHJDzUb+8hKRuTQrMA0GCSqGSIb3DQEBCwUAA4IBgQBjW6wd//v76I8kckVC27uE1OXQAm4/xun+FwIza5KC8jOpS1xsDX+2zUM6ojs76HuBgKURCglLGV6cjsr+3HK2gQPPnW4LJAFTnc9dkc7N2bZ2g7GZUPNtqcYbEeyMN/rtjLvVEbi91tIgZs3D7Tqx7fYIGIB/Yun16IjM0sP24aAgmRWUHKOOJJH0jvj5YHlYZdBRYBBMCQmLCWxer68uxSB0n7tOEIJS31izJMR2MBv890APuxmcCGkdGRJUHrz5drm181rMilppYBsUNTz/jLLhpDvOhm4gqWwTL/YGaFztFzvMCsxi7UfMR8lg7nBwDTyLBlchC78kntC0YikATwKAJzK2OHVS151/L5fc7mlH0+igkpZ2Wht3BANMJXxs+1j9KuKinfNwfhI8j9HWE6d28heT5XPLnDhH3an/lZVenDx7JIRY5N95kWZvIdBZRPk2wKxYhdPUD6I4nN59iTpKLMg+H/lsngpdVAYryQyp/ynCIGu8kLfCPeW/2ZQ=</ds:X509Certificate></ds:X509Data></ds:KeyInfo>
+    </md:KeyDescriptor>
+    <md:NameIDFormat>urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress</md:NameIDFormat>
+    <md:SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://idp.example.com/sso"/>
+  </md:IDPSSODescriptor>
+</md:EntityDescriptor>

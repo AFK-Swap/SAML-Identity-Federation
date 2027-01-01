@@ -1,0 +1,20 @@
+SAML-tracer
+GET https://sp.example.com/service1 -> 302
+GET https://idp.example.com/sso -> 200
+POST https://idp.example.com/login -> 200
+POST https://sp.example.com/acs -> 303
+GET https://sp.example.com/service1 -> 200
+GET https://sp.example.com/service2 -> 200
+Matching request ID id-3TXQpwqwMl09Z0F4w
+Verified the same campus session for both services.
+
+[IDP] Ready at https://idp.example.com
+[SP] Ready at https://sp.example.com
+[SP] Protected /service1 → signed AuthnRequest
+[IdP] Verified signed AuthnRequest with SP metadata
+[IdP] Password accepted. Created IdP session
+[IdP] Signed assertion, encrypted for SP, signed Response
+[SP] Verified Response, decrypted assertion and verified its signature
+[SP] Issuer, audience, times, recipient and request ID matched
+[SP] Granted /service1 using the SP session
+[SP] Granted /service2 using the SP session

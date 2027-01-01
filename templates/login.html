@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="login panel">
+  <div class="poster">
+    <div class="eyebrow">Campus services</div>
+    <h1>One sign-in for<br>both services.</h1>
+    <p>Access your student profile and library with your campus account.</p>
+    <img src="/static/quad.svg" alt="">
+  </div>
+  <div class="form">
+    <h2>Sign in</h2>
+    <p class="muted">Use your Meridian username and password.</p>
+    {% if error %}<p role="alert">{{ error }}</p>{% endif %}
+    <form action="/login" method="post">
+      <input type="hidden" name="csrf" value="{{ g.state.csrf }}">
+      <label for="username">Username</label>
+      <input id="username" name="username" autocomplete="username" required autofocus maxlength="64">
+      <label for="password">Password</label>
+      <input id="password" type="password" name="password" autocomplete="current-password" required maxlength="128">
+      <button class="primary wide">Sign in &nbsp; →</button>
+    </form>
+    <p class="small muted">Your password stays with the identity provider.</p>
+  </div>
+</section>
+{% endblock %}

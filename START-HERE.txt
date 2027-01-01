@@ -1,0 +1,43 @@
+CSE722  |  SAML 2.0 SINGLE SIGN-ON  |  KALI LINUX IN VMWARE
+
+Use your normal Kali account. No Windows changes, Docker or WSL are needed.
+You need internet access for the first installation.
+
+1. Extract the GitHub ZIP into your Kali home directory. In the folder
+   containing setup.sh, open a Kali terminal.
+
+   bash setup.sh
+   bash run.sh
+
+   Use the Linux filesystem inside Kali. Enter your Kali sudo password
+   when prompted. Setup adds two entries to Kali's /etc/hosts and
+   prepares a separate Firefox profile.
+
+2. Wait for both Ready lines. Leave the first terminal running.
+   Open another terminal in the same folder in Kali.
+
+   bash browser.sh
+
+3. Sign in using one of these demo accounts.
+
+   Username       Password
+   alice          Alice-Lab-722!
+   bob            Bob-Lab-722!
+
+   Service A      https://sp.example.com/service1
+   Service B      https://sp.example.com/service2
+
+   Click Open library on the student profile. Both services should show
+   the same user and session start time, with only one password prompt.
+   To change users, click Sign out and then End campus session.
+
+4. Verify the deployment in a third terminal in the same folder.
+
+   bash verify.sh
+
+   Both suites should say OK. Press Ctrl+C in the server terminal to stop.
+   Next time, use only bash run.sh and bash browser.sh.
+
+See README.md for troubleshooting and docs/CAPTURE.md for the bonus.
+The evidence folder contains the actual captures and test results.
+See docs/CHECKLIST.md for the requirements review. Keep .lab and .venv private.

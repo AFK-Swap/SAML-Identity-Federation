@@ -1,0 +1,13 @@
+.lab/
+.venv/
+.provision-*/
+__pycache__/
+*.py[cod]
+*.key
+*.pem
+*.pcap*
+*.log
+*.har
+*.sqlite*
+.env
+!evidence/lab.pcap

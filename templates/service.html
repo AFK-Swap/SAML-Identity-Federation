@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}{{ 'Student profile' if first else 'Library access' }}{% endblock %}
+{% block tools %}
+<form method="post" action="/logout" class="account">
+  <span>{{ user.displayName }}</span>
+  <input type="hidden" name="csrf" value="{{ g.state.csrf }}">
+  <button class="outline">Sign out</button>
+</form>
+{% endblock %}
+{% block content %}
+<nav aria-label="Services">
+  <a href="/service1" {% if first %}aria-current="page"{% endif %}>Student profile</a>
+  <a href="/service2" {% if not first %}aria-current="page"{% endif %}>Library access</a>
+</nav>
+<section class="hero {{ 'library' if not first }}">
+  <div class="eyebrow">Service {{ 'A' if first else 'B' }} &nbsp; · &nbsp; <span>{{ request.path }}</span></div>
+  <h1>{{ self.title() }}</h1>
+  <img src="/static/{{ 'quad' if first else 'books' }}.svg" alt="">
+</section>
+<div class="columns">
+  <section class="panel details">
+    <h2>{{ 'Campus identity' if first else 'Library membership' }}</h2>
+    <p class="muted">{{ 'Attributes released by idp.example.com' if first else 'Access granted with your campus session.' }}</p>
+    <dl>
+      <div><dt>{{ 'Full name' if first else 'Member' }}</dt><dd>{{ user.displayName }}</dd></div>
+      <div><dt>Username</dt><dd>{{ user.uid }}</dd></div>
+      <div><dt>Email</dt><dd>{{ user.mail }}</dd></div>
+      {% if first %}<div><dt>SAML NameID</dt><dd>{{ user.nameid }}</dd></div>
+      {% else %}<div><dt>Access</dt><dd>Reading rooms &amp; digital collections</dd></div>{% endif %}
+    </dl>
+  </section>
+  <aside class="panel">
+    <div class="status"><span aria-hidden="true">✓</span> Signed in</div>
+    <h2>Campus session</h2>
+    <p class="muted">Started at {{ issued }}<br>via idp.example.com</p>
+    <a class="primary" href="{{ '/service2' if first else '/service1' }}">{{ 'Open library' if first else 'Open profile' }} &nbsp; →</a>
+  </aside>
+</div>
+{% endblock %}

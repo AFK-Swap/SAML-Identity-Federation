@@ -1,0 +1,72 @@
+:root{--ink:#153b34;--muted:#566c65;--rule:#dae2dc;--pine:#164e43;--bg:#f5f6f1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI","Liberation Sans",Arial,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+.wrap{width:min(100% - 48px,1020px);margin-inline:auto}
+header{border-bottom:1px solid var(--rule);background:#fff}
+.top,footer,.account,.brand,.status,nav{display:flex;align-items:center}
+.top,footer{justify-content:space-between;gap:12px}
+.top{min-height:76px;font-size:15px}
+.brand{gap:10px;font:bold 27px Georgia,"Liberation Serif",serif;letter-spacing:-1px}
+.account{gap:22px}
+main{flex:1}
+footer{margin-top:40px;border-top:1px solid var(--rule);padding:19px 0 24px;color:var(--muted);font-size:13px}
+h1,h2,p,dl,dd{margin:0}
+h1{font:normal clamp(38px,4.5vw,56px)/1.08 Georgia,"Liberation Serif",serif;letter-spacing:-1.5px}
+h2{font-size:24px;line-height:1.23;letter-spacing:-.65px}
+p{margin-top:7px}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+a{color:inherit;text-decoration:none}
+button,input,.primary{font:inherit}
+button,.primary{font-weight:600;cursor:pointer;text-align:center;border-radius:9px;padding:11px 19px;transition:background .16s}
+.outline{background:white;border:1px solid #cdd9d1;color:var(--pine);padding:7px 16px;font-size:14px}
+.outline:hover{background:#edf2ea}
+.primary{border:0;background:var(--pine);color:white;display:inline-block;margin-top:24px}
+.primary:hover{background:#206857}
+.wide{width:100%}
+:focus-visible{outline:3px solid #c08d30;outline-offset:3px}
+nav{gap:32px;margin-bottom:25px;border-bottom:1px solid var(--rule)}
+nav a{padding:20px 0 15px;color:var(--muted);font-weight:600;border-bottom:3px solid transparent}
+nav a:hover,nav [aria-current]{border-color:var(--pine);color:var(--pine)}
+.hero,.poster{position:relative;overflow:hidden;background:#174d43;color:#fff}
+.hero{padding:38px 42px;border-radius:17px}
+.hero.library{background:#26465b}
+.hero img,.poster img{position:absolute;bottom:0;right:0;width:43%}
+.hero img{max-width:386px}
+.hero h1,.eyebrow,.poster p{position:relative;z-index:1}
+.eyebrow{font-size:13px;letter-spacing:1.8px;text-transform:uppercase;font-weight:bold;color:#dcf3af;margin-bottom:14px}
+.eyebrow span{text-transform:none;letter-spacing:.5px}
+.library .eyebrow{color:#ffda9c}
+.columns{display:grid;grid-template-columns:1.75fr 1fr;gap:22px;margin-top:22px}
+.panel{background:white;border:1px solid var(--rule);border-radius:17px;overflow:hidden}
+.details,aside{padding:30px 34px}
+dl{margin-top:20px}
+dl div{display:grid;grid-template-columns:32% 1fr;gap:12px;border-top:1px solid var(--rule);padding:11px 0}
+dl div:last-child{padding-bottom:0}
+dt{color:var(--muted)}
+dd{font-weight:600;overflow-wrap:anywhere}
+.status{color:#226442;font-weight:600;gap:8px;font-size:14px;margin-bottom:20px}
+.status span{display:grid;place-content:center;background:#d9f1d2;width:24px;height:24px;border-radius:50%}
+aside p{line-height:1.7}
+.login{display:grid;grid-template-columns:1fr 1.06fr;margin:clamp(34px,8vh,90px) auto 0;max-width:930px}
+.poster{padding:48px 40px 190px}
+.poster p{margin-top:18px;color:#deebe2;max-width:300px;font-size:17px}
+.poster img{width:100%}
+.form{padding:48px 52px;align-self:center}
+.form h2,.message h2{font:normal 38px Georgia,"Liberation Serif",serif;letter-spacing:-1px}
+label{font-weight:bold;display:block;margin:20px 0 6px;font-size:15px}
+input{border:1px solid #b6c5bd;border-radius:8px;padding:11px;width:100%;color:inherit}
+input:focus-visible{outline:2px solid #438573;outline-offset:1px}
+.form .small{margin-top:20px}
+[role=alert]{color:#932e22;margin-top:16px}
+.message{max-width:570px;margin:64px auto 0;padding:40px}
+@media(max-width:760px){
+  .wrap{width:calc(100% - 32px)}.top{min-height:66px}.account span{display:none}
+  .brand{font-size:22px}.brand svg{width:30px}
+  .login,.columns{grid-template-columns:1fr}.poster{padding:28px}.poster p{display:none}
+  .poster img{width:46%}.hero{padding:28px 24px}.hero img{width:35%;opacity:.6}
+  .details,aside,.form,.message{padding:26px 22px}nav{gap:22px;font-size:15px}
+  dl div{grid-template-columns:1fr;gap:1px}footer{flex-wrap:wrap}.top>.muted{font-size:13px}
+  h1{font-size:35px}.eyebrow{font-size:11px}
+}
+@media(max-width:480px){.hero img,.poster img{display:none}}

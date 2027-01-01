@@ -1,0 +1,7 @@
+Firefox 153.8.0 acceptInsecureCerts = False
+Reached https://idp.example.com/sso
+Reached https://sp.example.com/service1
+Reached https://sp.example.com/service2
+One password entry for Bob, same session on both services.
+Reached https://idp.example.com/sign-out
+Signed out of both services.

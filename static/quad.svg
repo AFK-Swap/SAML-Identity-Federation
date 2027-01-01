@@ -1,0 +1,20 @@
+<svg viewBox="0 0 460 200" xmlns="http://www.w3.org/2000/svg" fill="none">
+ <defs>
+  <pattern id="b" patternUnits="userSpaceOnUse" x="0" y="0" width="48" height="100">
+   <path d="M3 100V33a21 21 0 0 1 42 0v67M8 100V33a16 16 0 0 1 32 0v67" stroke="#b8d8b9" stroke-width="1.3"/>
+  </pattern>
+  <g id="tree" fill="#153f39" stroke="#9ac3a6" stroke-width="1.3">
+   <path d="M0 0v-50M0-20C-34-18-9-95 0-111 9-95 34-18 0-20Z"/><path d="M0-17v-60m0 39-9-15m9 4 8-15"/>
+  </g>
+ </defs>
+ <circle cx="298" cy="97" r="78" fill="#f4cf78"/>
+ <g stroke="#bfdcbe" stroke-width="1.5"><path d="M92 60h76m-42-6h58m-141 64h65M364 43h70m-49-6h30M201 37l8 4 8-6m-30 12 6 3 7-5"/>
+ <path d="M96 201V99h370v102" fill="#22574c"/>
+ <path d="M82 100l80-44 84 44Z" fill="#22574c"/><path d="M106 94l56-30 58 30ZM232 91h228M86 105h374"/>
+ <circle cx="162" cy="82" r="6"/>
+ <path d="M95 111h368v90H95z" fill="url(#b)" stroke="none"/>
+ </g>
+ <use href="#tree" x="54" y="202"/><use href="#tree" transform="translate(81 201) scale(.71)"/>
+ <use href="#tree" transform="translate(396 205) scale(1.32)"/><use href="#tree" transform="translate(428 205) scale(.84)"/>
+ <path d="M0 192q54-10 120 0t146 0 194 0" stroke="#b8d8b9"/>
+</svg>

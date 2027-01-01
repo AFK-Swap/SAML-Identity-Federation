@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Returning to Meridian</title>
+<link rel="icon" href="data:,"></head>
+<body><form action="{{ acs }}" method="post" id="saml">
+<input type="hidden" name="SAMLResponse" value="{{ response }}">
+<input type="hidden" name="RelayState" value="{{ relay }}">
+<noscript><button>Continue to the requested service</button></noscript></form>
+<script nonce="{{ g.nonce }}">document.getElementById("saml").submit()</script></body></html>

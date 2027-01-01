@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Campus sign-in{% endblock %} · Meridian</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/campus.css">
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <div class="brand">
+        <svg viewBox="0 0 40 40" width="35" height="35" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#174c43"/><path d="M8 29V11l12 12 12-12v18M14 29V24l6 6 6-6v5" fill="none" stroke="#e7f4bc" stroke-linejoin="round" stroke-width="2.6"/></svg>
+        Meridian
+      </div>
+      {% block tools %}<span class="muted">Campus identity</span>{% endblock %}
+    </div>
+  </header>
+  <main class="wrap">{% block content %}{% endblock %}</main>
+  <footer class="wrap"><span>Meridian University &nbsp; / &nbsp; CSE722</span><span>{{ request.host }}</span></footer>
+</body>
+</html>
